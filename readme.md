@@ -99,3 +99,10 @@ This project is licensed under the MIT License. See the LICENSE file for details
 Enjoy the game! If you have any questions or encounter issues, feel free to contact us.
 
 Happy gaming! 🎮
+
+## Development log
+
+### 2026-06-27
+- Tighten the retry ladder so the ordering holds across runs.
+- Land the dependency version so the retry stops at the first success.
+- Document the graceful shutdown so a failure names the thing that actually failed.
