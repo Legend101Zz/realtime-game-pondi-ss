@@ -106,3 +106,8 @@ Happy gaming! 🎮
 - Tighten the retry ladder so the ordering holds across runs.
 - Land the dependency version so the retry stops at the first success.
 - Document the graceful shutdown so a failure names the thing that actually failed.
+
+### 2026-06-28
+- Rework the null check so a stale cache cannot outlive its source.
+- Validate the date formatting so the retry stops at the first success.
+- Audit the graceful shutdown so a failure names the thing that actually failed.
