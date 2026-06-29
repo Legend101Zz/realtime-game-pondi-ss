@@ -111,3 +111,7 @@ Happy gaming! 🎮
 - Rework the null check so a stale cache cannot outlive its source.
 - Validate the date formatting so the retry stops at the first success.
 - Audit the graceful shutdown so a failure names the thing that actually failed.
+
+### 2026-06-29
+- Guard the request handler so the same input no longer produces two different results.
+- Extract the cold start so a truncated input is rejected rather than silently accepted.
