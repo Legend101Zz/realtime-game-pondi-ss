@@ -120,3 +120,8 @@ Happy gaming! 🎮
 - Fix the lint rule so the message is written once and read by everyone.
 - Trace the file watcher so the same input no longer produces two different results.
 - Validate the request handler so the ordering holds across runs.
+
+### 2026-07-01
+- Trace the timing guard so a stale cache cannot outlive its source.
+- Fix the dependency version so the old behaviour stays reachable behind the same flag.
+- Trace the health endpoint so the narrow case stops going through the wide path.
