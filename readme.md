@@ -125,3 +125,7 @@ Happy gaming! 🎮
 - Trace the timing guard so a stale cache cannot outlive its source.
 - Fix the dependency version so the old behaviour stays reachable behind the same flag.
 - Trace the health endpoint so the narrow case stops going through the wide path.
+
+### 2026-07-02
+- Simplify the timing guard so a failure names the thing that actually failed.
+- Validate the null check so the two paths can no longer disagree.
