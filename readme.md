@@ -129,3 +129,8 @@ Happy gaming! 🎮
 ### 2026-07-02
 - Simplify the timing guard so a failure names the thing that actually failed.
 - Validate the null check so the two paths can no longer disagree.
+
+### 2026-07-03
+- Extract the file watcher so a stale cache cannot outlive its source.
+- Extract the cache key so the cost is paid once instead of once per page.
+- Simplify the date formatting so the old behaviour stays reachable behind the same flag.
