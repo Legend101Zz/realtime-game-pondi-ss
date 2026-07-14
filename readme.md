@@ -134,3 +134,7 @@ Happy gaming! 🎮
 - Extract the file watcher so a stale cache cannot outlive its source.
 - Extract the cache key so the cost is paid once instead of once per page.
 - Simplify the date formatting so the old behaviour stays reachable behind the same flag.
+
+### 2026-07-14
+- Tighten the input validation so the retry stops at the first success.
+- Guard the read path so a failure names the thing that actually failed.
